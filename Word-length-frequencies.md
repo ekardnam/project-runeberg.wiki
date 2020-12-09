@@ -16,4 +16,4 @@ word length - freq (%) - std dev
 13 - 0.16  - 0.12
 14 - 0.06  - 0.07
 ```
-![](https://imgur.com/btpsXVD)
+![](https://i.imgur.com/btpsXVD.png)
