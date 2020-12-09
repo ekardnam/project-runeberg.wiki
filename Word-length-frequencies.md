@@ -1,4 +1,5 @@
 The word length frequency distribution is the following:
+```
 word length - freq (%) - std dev
 1  - 4.55  - 1.90
 2  - 23.99 - 2.82
@@ -14,3 +15,4 @@ word length - freq (%) - std dev
 12 - 0.36  - 0.22
 13 - 0.16  - 0.12
 14 - 0.06  - 0.07
+```
