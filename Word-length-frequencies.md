@@ -17,3 +17,9 @@ word length - freq (%) - std dev
 14 - 0.06  - 0.07
 ```
 ![](https://i.imgur.com/btpsXVD.png)
+
+The Liber Primus deviates from the average frequency of length-2 words of 3.02 standard deviations, this has a chance of 1 in a 100 to happen.
+
+This image shows the distribution of frequencies of length-2 words across the books of Project Runeberg:
+![](https://i.imgur.com/grFiEDQ.png) 
+Basically on the x axis there is the normalized frequency of length-2 words and on the y the number of books that have such frequency. The LP stands at x=0.15
