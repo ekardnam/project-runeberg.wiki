@@ -22,4 +22,5 @@ The Liber Primus deviates from the average frequency of length-2 words of 3.02 s
 
 This image shows the distribution of frequencies of length-2 words across the books of Project Runeberg:
 ![](https://i.imgur.com/grFiEDQ.png) 
+
 Basically on the x axis there is the normalized frequency of length-2 words and on the y the number of books that have such frequency. The LP stands at x=0.15
